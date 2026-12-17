@@ -198,7 +198,7 @@ function Autoservis() {
         <p>
           Máte poškozené vozidlo po krupobití? Opravíme jej šetrnou metodou PDR
           bez poškození laku. Spolupracujeme s firmou Doktor Důlek (
-          <a target="_blank" href="https://www.doktor-dulek.cz/cs/">
+          <a target="_blank" href="https://www.doktor-dulek.cz/cs/" rel="noreferrer">
             www.doktor-dulek.cz
           </a>
           ), který je smluvním partnerem pojišťoven. Také pomůžeme s vyřízením

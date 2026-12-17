@@ -1,4 +1,3 @@
-import Hero from "../../components/Hero/Hero"
 import ServiceBlob from "../../components/ServiceBlob/ServiceBlob"
 import "./home.css"
 

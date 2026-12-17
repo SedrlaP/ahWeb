@@ -1,3 +1,4 @@
+import PropTypes from "prop-types"
 import "./hero.css"
 
 function Hero({ title, img, id }) {
@@ -7,6 +8,12 @@ function Hero({ title, img, id }) {
       {img && <img className="hero__img" src={`/${img}.png`} />}
     </div>
   )
+}
+
+Hero.propTypes = {
+  title: PropTypes.string.isRequired,
+  img: PropTypes.string,
+  id: PropTypes.string,
 }
 
 export default Hero

@@ -102,7 +102,7 @@ function PojistneUdalosti() {
           Můžete si stáhnout formulář v pdf{" "}
           <a
             href="https://www.autocentrum.cz/data/File/2017/servis/specialista_oprav/formular-o-nehode.pdf"
-            target="_blank"
+            target="_blank" rel="noreferrer"
           >
             Záznam o dopravní nehodě
           </a>
